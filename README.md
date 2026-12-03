@@ -32,7 +32,7 @@ Software developer working across **full-stack engineering, mobile development a
   <img src="https://skillicons.dev/icons?i=nextjs" width="42" alt="Next.js" />&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=nodejs" width="42" alt="Node.js" />&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=express" width="42" alt="Express" />
-  <br><br>
+  <br>
   <img src="https://skillicons.dev/icons?i=py" width="42" alt="Python" />&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=sklearn" width="42" alt="Scikit-learn" />&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=pytorch" width="42" alt="PyTorch" />&nbsp;&nbsp;
