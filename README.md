@@ -1,32 +1,41 @@
-<p align="center">
-  <img src="assets/header.png" alt="aphrodite — Software engineering / Applied AI" width="100%">
-</p>
+<div align="center">
+  <img src="assets/cover.png" width="100%" alt="aphrodite — Software engineering and applied AI">
+</div>
 
-Full-stack developer with 4+ years of experience, working across **web, mobile, and applied AI**. I build software with an emphasis on thoughtful interfaces, performance, and reliable engineering.
+I’m a full-stack developer working across web, mobile, and artificial intelligence, with 4+ years of development experience. I enjoy turning complex ideas into software that feels simple to use.
 
-My AI experience spans Python, machine learning, LLM integration, knowledge-base retrieval, and generative AI workflows — with a particular interest in bringing AI into practical products.
+## What I work on
 
-## Selected work
+**Software engineering** — Full-stack development, interface engineering, performance optimization, and building production-ready digital products.
 
-**[Vanimo FTZ ↗](https://vanimoftz.com.pg/)** &nbsp; `WEB` · `LIVE`  
-Core developer of an international investment and infrastructure platform. Web engineering, UI/UX, performance, SEO & GEO.
+**Applied AI** — Python-based machine learning, data preprocessing, feature engineering, model training and evaluation, and generative AI workflows. Interested in LLM applications, retrieval-augmented generation (RAG), and intelligent systems.
 
-**Mnemu** &nbsp; `MOBILE` · `AI` · `IN DEVELOPMENT`  
-A visual vocabulary-learning app combining AI-generated illustrations, memory techniques, and interactive learning.
+## Selected projects
 
-**Lunar Landing Site Navigator** &nbsp; `SCIENTIFIC DATA` · `WEB`  
-A lunar exploration project focused on landing-site analysis and visualization. Led frontend development and UI/UX.
+<table>
+  <tr>
+    <td width="32%"><a href="https://vanimoftz.com.pg/"><img src="assets/vanimo.png" width="100%" alt="Abstract architectural illustration for Vanimo FTZ"></a></td>
+    <td width="68%"><strong><a href="https://vanimoftz.com.pg/">Vanimo FTZ ↗</a></strong><br><sub>WEB PLATFORM · LIVE</sub><br><br>Core developer of an international investment and development platform. Focused on web engineering, UI/UX, performance, SEO and GEO.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/mnemu.png" width="100%" alt="Illustration of visual learning cards for Mnemu"></td>
+    <td><strong>Mnemu</strong><br><sub>MOBILE APPLICATION · IN DEVELOPMENT</sub><br><br>A visual vocabulary-learning app using AI-generated imagery, memory techniques, and interactive practice.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/lunar.png" width="100%" alt="Illustration of lunar terrain and landing site analysis"></td>
+    <td><strong>Lunar Landing Site Navigator</strong><br><sub>SCIENTIFIC DATA · WEB PROJECT</sub><br><br>Frontend and UI/UX lead for a lunar landing-site exploration and visualization project.</td>
+  </tr>
+</table>
 
-**Before Six** &nbsp; `GAME` · `CONCEPT`  
-A time-driven horror detective game for Android, designed around evidence, interrogation, and AI-authored mysteries.
+## Technology stack
 
-## Technical toolkit
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | TypeScript · JavaScript · Python |
+| **Web & mobile** | React · Next.js · Node.js · Express · React Native · Expo |
+| **AI & data** | NumPy · Pandas · scikit-learn |
+| **Infrastructure** | Firebase · Cloudflare · Git |
 
-**Languages** &nbsp; `TypeScript` `JavaScript` `Python`  
-**Engineering** &nbsp; `React` `Next.js` `Node.js` `Express` `React Native` `Expo`  
-**AI & data** &nbsp; `Machine Learning` `LLMs` `Retrieval` `Generative AI`  
-**Infrastructure** &nbsp; `Firebase` `Cloudflare` `Git`
-
----
-
-<p align="center"><a href="https://github.com/aphrodite31416?tab=repositories">Explore my repositories ↗</a></p>
+<div align="center">
+  <a href="https://github.com/aphrodite31416?tab=repositories"><img src="assets/explore.png" width="225" alt="Explore my repositories"></a>
+</div>
