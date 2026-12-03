@@ -26,23 +26,24 @@ Software developer working across **full-stack engineering, mobile development a
 ### Technologies & tools
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,firebase,git&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,firebase,git&amp;theme=light">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,firebase,git&amp;theme=light" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Express, Firebase and Git" width="390">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=ts" width="42" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=js" width="42" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=py" width="42" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=react" width="42" alt="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="42" alt="Next.js" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="42" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express" width="42" alt="Express" />
+  <img src="https://skillicons.dev/icons?i=firebase" width="42" alt="Firebase" />
+  <img src="https://skillicons.dev/icons?i=git" width="42" alt="Git" />
 </p>
 
 ### Selected projects
 
 **[Vanimo FTZ](https://vanimoftz.com.pg/)** &nbsp; <sub>WEB PLATFORM · LIVE</sub>  
-Core developer of an international investment and infrastructure platform, contributing to full-stack development, UI/UX, performance, SEO and GEO.
+Core developer of an international investment and infrastructure platform, contributing to full-stack development, UI/UX, performance, SEO and GEO. [Live](https://vanimoftz.com.pg/)
 
-**[Lunar Landing Site Navigator](https://github.com/aphrodite31416/lunar-landing-site-navigator)** &nbsp; <sub>SCIENTIFIC SOFTWARE</sub>  
-Interactive lunar terrain and landing-site visualization, with a focus on frontend engineering and scientific data presentation. [Live demo](https://lunar-landing-site-nav-outliers.pages.dev/)
-
-**Mnemu** &nbsp; <sub>MOBILE · IN DEVELOPMENT</sub>  
-A visual vocabulary-learning app combining AI-generated illustrations, memory techniques and interactive practice.
+**[Lunar Landing Site Navigator](https://github.com/aphrodite31416/lunar-landing-site-navigator)** &nbsp; <sub>SCIENTIFIC SOFTWARE · LIVE</sub>  
+Interactive lunar terrain and landing-site visualization, with a focus on frontend engineering and scientific data presentation. [Live](https://lunar-landing-site-nav-outliers.pages.dev/)
 
 ---
 
