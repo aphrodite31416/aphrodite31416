@@ -48,8 +48,8 @@ Software developer working across **full-stack engineering, mobile development a
       <br><br>
       Core developer of an international investment and infrastructure platform, contributing to web engineering, UI/UX, performance, SEO and GEO.
       <br><br>
-      <a href="https://github.com/aphrodite31416/vanimo-ftz"><img src="https://img.shields.io/badge/Repository-30363d?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>&nbsp;
-      <a href="https://vanimoftz.com.pg/"><img src="https://img.shields.io/badge/Live%20website-7057a8?style=flat-square" alt="Live website"></a>
+      <a href="https://github.com/aphrodite31416/vanimo-ftz" target="_blank"><img src="https://img.shields.io/badge/Repository-30363d?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>&nbsp;
+      <a href="https://vanimoftz.com.pg/" target="_blank"><img src="https://img.shields.io/badge/Live%20website-7057a8?style=flat-square" alt="Live website"></a>
     </td>
     <td width="50%" valign="top">
       <sub>02 / SCIENTIFIC SOFTWARE</sub>
@@ -58,8 +58,8 @@ Software developer working across **full-stack engineering, mobile development a
       <br><br>
       Interactive lunar exploration platform focused on terrain visualization, landing-site analysis, frontend engineering and scientific data presentation.
       <br><br>
-      <a href="https://github.com/aphrodite31416/lunar-landing-site-navigator"><img src="https://img.shields.io/badge/Repository-30363d?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>&nbsp;
-      <a href="https://lunar-landing-site-nav-outliers.pages.dev/"><img src="https://img.shields.io/badge/Live%20app-7057a8?style=flat-square" alt="Live app"></a>
+      <a href="https://github.com/aphrodite31416/lunar-landing-site-navigator" target="_blank"><img src="https://img.shields.io/badge/Repository-30363d?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>&nbsp;
+      <a href="https://lunar-landing-site-nav-outliers.pages.dev/" target="_blank"><img src="https://img.shields.io/badge/Live%20app-7057a8?style=flat-square" alt="Live app"></a>
     </td>
   </tr>
 </table> 
