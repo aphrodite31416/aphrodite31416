@@ -1,34 +1,43 @@
-<div align="center">
-  <a href="https://github.com/aphrodite31416">
-    <img width="100%" alt="Aphrodite — Software, AI & Product Development" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:111827,50:25234B,100:433878&amp;height=170&amp;section=header&amp;text=aphrodite.&amp;fontSize=64&amp;fontColor=F5F3FF&amp;fontAlignY=48&amp;desc=SOFTWARE%20%2F%20AI%20%2F%20PRODUCT&amp;descSize=12&amp;descAlignY=77" />
-  </a>
-  <h3>Building software with purpose.</h3>
-  <p>Full-stack developer · AI enthusiast · Product builder</p>
-</div>
+# aphrodite
 
-## About
+`SOFTWARE ENGINEERING` &nbsp; / &nbsp; `WEB & MOBILE` &nbsp; / &nbsp; `APPLIED AI`
 
-I build digital products at the intersection of software engineering, AI, and thoughtful design. My focus is on creating reliable, intuitive experiences that solve real problems.
+Full-stack developer working on web platforms, mobile applications, and AI-driven products. I care about clean interfaces, reliable software, and the details that make a product feel complete.
 
-## Selected Work
+## Selected projects
 
-| Project | Role & Contribution |
-| :--- | :--- |
-| **[Vanimo Free Trade Zone](https://vanimoftz.com.pg/)** | Core Web Developer — Official organizational website in Papua New Guinea, with a focus on web engineering, UI/UX, performance, SEO and GEO. |
-| **Mnemu** | Creator & Developer — An AI-powered visual vocabulary and memory-learning application. *In development.* |
+<table>
+  <tr>
+    <td width="24%" valign="top"><sub>01 / WEB</sub><h3>Vanimo FTZ</h3><code>Live</code></td>
+    <td valign="top">
+      <strong>Investment &amp; infrastructure platform</strong><br>
+      Core developer of the official website for a free trade zone in Papua New Guinea. Worked on web engineering, UI/UX, performance, SEO and GEO.<br><br>
+      <a href="https://vanimoftz.com.pg/">Visit website ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><sub>02 / MOBILE</sub><h3>Mnemu</h3><code>In development</code></td>
+    <td valign="top">
+      <strong>Visual vocabulary learning</strong><br>
+      A mobile learning app that combines AI-generated illustrations, visual mnemonics, and interactive practice to make vocabulary more memorable.
+    </td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><sub>03 / GAME</sub><h3>Before Six</h3><code>Concept</code></td>
+    <td valign="top">
+      <strong>Horror detective game</strong><br>
+      A first-person 2D mystery game concept for Android, centered on evidence, suspect interrogation, time-sensitive decisions, and AI-authored cases.
+    </td>
+  </tr>
+</table>
 
-## Technologies & Tools
+## Toolkit
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,python,firebase,git,github&amp;perline=10" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, Python, Firebase, Git and GitHub" />
-</p>
-
-## Currently Exploring
-
-Applied AI · Full-stack engineering · Mobile development · Human-centered product design
+**Languages** &nbsp; `TypeScript` `JavaScript` `Python`<br>
+**Web** &nbsp; `React` `Next.js` `Node.js` `Express`<br>
+**Mobile** &nbsp; `React Native` `Expo`<br>
+**Infrastructure & tools** &nbsp; `Firebase` `Git` `GitHub`
 
 ---
 
-<div align="center">
-  <sub>Curiosity drives the work. Craft shapes the outcome.</sub>
-</div>
+<sub><a href="https://github.com/aphrodite31416?tab=repositories">Explore repositories ↗</a></sub>
