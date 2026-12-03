@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b23"/><stop offset="1" stop-color="#10161c"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#42786f" stop-opacity=".34"/><stop offset="1" stop-color="#14232b" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b5d1c8" stroke-opacity=".055" stroke-width="1"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="1198" height="318" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#grid)"/>
+<ellipse cx="940" cy="151" rx="330" ry="260" fill="url(#glow)"/>
+<path d="M44 50 H1156 M44 270 H1156" stroke="#b3cfc6" stroke-opacity=".21"/>
+<g fill="#a1b8b6" font-family="DejaVu Sans Mono, monospace" font-size="11" letter-spacing="2.5">
+<text x="50" y="33">PERSONAL / DEVELOPMENT INDEX</text>
+<text x="1150" y="33" text-anchor="end">APH / 31416</text>
+<text x="50" y="294">WEB  /  MOBILE  /  AI</text>
+<text x="1150" y="294" text-anchor="end">3.1416</text>
+</g>
+<rect x="50" y="77" width="7" height="7" rx="1" fill="#a3e2c6"/>
+<text x="69" y="85" fill="#a3e2c6" font-family="DejaVu Sans Mono, monospace" font-size="13" letter-spacing="2.3">SOFTWARE ENGINEERING &amp; APPLIED AI</text>
+<text x="44" y="185" font-family="DejaVu Sans, sans-serif" font-size="98" letter-spacing="-5" font-weight="700" fill="#f2f4ed">aphrodite<tspan fill="#a3e2c6">.</tspan></text>
+<text x="53" y="231" font-family="DejaVu Sans, sans-serif" font-size="22" letter-spacing=".5" fill="#b5c4c5">Full-stack developer · AI / ML</text>
+<g transform="translate(965 160)" fill="none" stroke="#91bfae">
+ <circle r="103" stroke-opacity=".18"/>
+ <circle r="89" stroke-opacity=".35" stroke-dasharray="2 7"/>
+ <circle r="56" stroke-opacity=".15"/>
+ <path d="M-124 0H124M0-104V104" stroke-opacity=".19" stroke-dasharray="3 6"/>
+ <ellipse rx="112" ry="43" transform="rotate(-32)" stroke-opacity=".85" stroke-width="1.6"/>
+ <ellipse rx="112" ry="43" transform="rotate(32)" stroke-opacity=".50" stroke-width="1.4"/>
+ <ellipse rx="112" ry="43" transform="rotate(90)" stroke-opacity=".42" stroke-width="1.2"/>
+ <circle r="25" fill="#182c31" stroke="#a3e2c6" stroke-opacity=".8" stroke-width="1.3"/>
+ <path d="M-9 0H9M0-9V9" stroke="#a3e2c6" stroke-width="1.4"/>
+ <circle cx="95" cy="-59" r="5" fill="#a3e2c6" stroke="#101b23" stroke-width="2"/>
+ <circle cx="-95" cy="-59" r="3.5" fill="#d6e6db" stroke="none"/>
+ <circle cx="0" cy="112" r="3" fill="#a3e2c6" stroke="none"/>
+</g>
+<path d="M809 73h14m-14 0v14M1120 73h-14m14 0v14M809 247h14m-14 0v-14M1120 247h-14m14 0v-14" fill="none" stroke="#9ab4ae" stroke-opacity=".5"/>
+</g>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#46635f" stroke-opacity=".8"/>
+</svg>
