@@ -15,7 +15,6 @@ I build digital products at the intersection of software engineering, AI, and th
 | Project | Role & Contribution |
 | :--- | :--- |
 | **[Vanimo Free Trade Zone](https://vanimoftz.com.pg/)** | Core Web Developer — Official organizational website in Papua New Guinea, with a focus on web engineering, UI/UX, performance, SEO and GEO. |
-| **[Bangladesh AI Championship](https://bdaichamp.org/)** | Founder & Executive Director — A nationwide initiative making AI education and competitions more accessible to students. |
 | **Mnemu** | Creator & Developer — An AI-powered visual vocabulary and memory-learning application. *In development.* |
 
 ## Technologies & Tools
