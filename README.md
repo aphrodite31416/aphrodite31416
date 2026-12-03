@@ -14,7 +14,7 @@ Software developer working across **full-stack engineering, mobile development a
   <tr>
     <td width="50%" valign="top">
       <strong>Software engineering</strong><br><br>
-      Developing end-to-end web and mobile applications with an emphasis on maintainability, responsive interfaces and performance.
+      Developing end-to-end web and mobile applications with scalable architecture, maintainable code, intuitive interfaces, optimized performance, and modern engineering practices.
     </td>
     <td width="50%" valign="top">
       <strong>Artificial intelligence</strong><br><br>
