@@ -39,11 +39,11 @@ Software developer working across **full-stack engineering, mobile development a
 
 ### Selected projects
 
-**[Vanimo FTZ](https://vanimoftz.com.pg/)** &nbsp; <sub>WEB PLATFORM · LIVE</sub>  
-Core developer of an international investment and infrastructure platform, contributing to full-stack development, UI/UX, performance, SEO and GEO. [Live](https://vanimoftz.com.pg/)
+**[Vanimo FTZ](https://github.com/aphrodite31416/vanimo-ftz)** &nbsp; <sub>WEB PLATFORM · [Live](https://vanimoftz.com.pg/)</sub>  
+Core developer of an international investment and infrastructure platform, contributing to full-stack development, UI/UX, performance, SEO and GEO.
 
-**[Lunar Landing Site Navigator](https://github.com/aphrodite31416/lunar-landing-site-navigator)** &nbsp; <sub>SCIENTIFIC SOFTWARE · LIVE</sub>  
-Interactive lunar terrain and landing-site visualization, with a focus on frontend engineering and scientific data presentation. [Live](https://lunar-landing-site-nav-outliers.pages.dev/)
+**[Lunar Landing Site Navigator](https://github.com/aphrodite31416/lunar-landing-site-navigator)** &nbsp; <sub>SCIENTIFIC SOFTWARE · [Live](https://lunar-landing-site-nav-outliers.pages.dev/)</sub>  
+Interactive lunar terrain and landing-site visualization, with a focus on frontend engineering and scientific data presentation. 
 
 ---
 
