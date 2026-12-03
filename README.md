@@ -26,14 +26,14 @@ Software developer working across **full-stack engineering, mobile development a
 ### Technologies & tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts" width="42" alt="TypeScript" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=js" width="42" alt="JavaScript" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=py" width="42" alt="Python" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=react" width="42" alt="React" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs" width="42" alt="Next.js" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=nodejs" width="42" alt="Node.js" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=express" width="42" alt="Express" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=firebase" width="42" alt="Firebase" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts" width="42" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" width="42" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=py" width="42" alt="Python" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=react" width="42" alt="React" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs" width="42" alt="Next.js" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs" width="42" alt="Node.js" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=express" width="42" alt="Express" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase" width="42" alt="Firebase" />&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=git" width="42" alt="Git" />
 </p>
 
